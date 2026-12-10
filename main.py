@@ -1,5 +1,5 @@
 from data.coins import coins
-from srs.coins_operations import show_coins
+from srs.coins_operations import show_coins,add_coins
 
 
 def main():
@@ -14,7 +14,10 @@ def main():
         match user:
             case '1':
                 show_coins()
-
+            case '2':
+                add_coins()
+            case '3':
+                pass
 
 if __name__ == '__main__':
     main()
